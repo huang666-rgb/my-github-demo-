@@ -14,6 +14,10 @@ dist-ssr
 coverage
 *.local
 
+# 后端构建产物与环境变量（含密钥，禁止提交）
+backend/target
+.env
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -37,3 +41,7 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+
+# 内部工作记录与编辑器笔记（不需要提交到仓库）
+.workbuddy/
+.trae/

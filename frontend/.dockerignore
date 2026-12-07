@@ -1,0 +1,7 @@
+# Docker 构建上下文排除项
+.env
+.git
+node_modules
+dist
+backend/target
+backend/node_modules
