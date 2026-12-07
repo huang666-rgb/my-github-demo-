@@ -29,7 +29,7 @@ import { ProjectModule } from './project/project.module';
         bigNumberStrings: false,
         autoLoadEntities: true,
         synchronize: false,
-        extra: { multipleStatements: true },
+        extra: { multipleStatements: true,allowPublicKeyRetrieval: true },
       }),
     }),
     AuthModule,
