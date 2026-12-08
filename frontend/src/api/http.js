@@ -1,5 +1,8 @@
-// 统一 HTTP 封装：同源 /api（开发走 Vite proxy，生产走 Nginx 反代）
-const BASE = import.meta.env.VITE_API_BASE_URL || '/api'
+// 统一 HTTP 封装：
+// - 开发环境走 Vite proxy 的 /api
+// - 生产环境优先用环境变量 VITE_API_BASE_URL，未配置时回退到 Railway 后端地址
+const RAILWAY_FALLBACK = 'https://my-github-demo-production.up.railway.app/api'
+const BASE = import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? '/api' : RAILWAY_FALLBACK)
 
 export const getToken = () => sessionStorage.getItem('token') || ''
 
